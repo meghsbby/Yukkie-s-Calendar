@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Yukie's Calendar</title>
+
+  <!-- Pixel Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- TOP CARD -->
+    <div class="glass title-card">
+      <h1><span class="diamond">♦</span> Yukie's <span class="diamond">♦</span><br>calendar</h1>
+      <div class="divider">
+        <span>.........</span> <span class="skull">☠</span> <span>.........</span>
+      </div>
+    </div>
+
+    <!-- DATE CARD -->
+    <div class="glass date-card">
+      <div id="day">19</div>
+      <div id="month"><span class="diamond small-diamond">♦</span> MAY <span class="diamond small-diamond">♦</span></div>
+    </div>
+
+    <!-- QUOTE CARD -->
+    <div class="glass quote-card-container">
+      <div class="quote-card">
+        <img id="character-img" src="images/luffy.png">
+
+        <div class="quote-content">
+          <span class="quote-mark left">“</span>
+          <p id="quote">
+            "No matter how hard or impossible it is, never lose sight of your goal."
+          </p>
+          <span class="quote-mark right">”</span>
+
+          <span id="character-name">
+            — Monkey D. Luffy
+          </span>
+        </div>
+      </div>
+      
+      <div class="divider bottom-divider">
+        <span>..............</span> <span class="skull">☠</span> <span>..............</span>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

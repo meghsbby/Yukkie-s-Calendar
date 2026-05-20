@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+  font-family: 'Silkscreen', sans-serif;
+  background-image: url("images/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  user-select: none;
+  -webkit-app-region: drag;
+  color: black;
+  padding-top: 20px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 90%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: rgba(255,255,255,0.45);
+  border: 1px solid rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  border-radius: 20px;
+}
+
+/* TITLE CARD */
+.title-card {
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+}
+
+.title-card h1 {
+  font-size: 14px;
+  color: black;
+  letter-spacing: 1px;
+  line-height: 1.4;
+  margin-bottom: 5px;
+}
+
+.diamond {
+  font-size: 8px;
+  vertical-align: middle;
+}
+
+.small-diamond {
+  font-size: 6px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 12px;
+  width: 100%;
+}
+
+.skull {
+  font-size: 16px;
+}
+
+/* DATE CARD */
+.date-card {
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+#day {
+  font-size: 48px;
+  color: black;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+#month {
+  font-size: 10px;
+  color: black;
+  letter-spacing: 2px;
+}
+
+/* QUOTE CARD */
+.quote-card-container {
+  width: 100%;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quote-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+#character-img {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.quote-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  padding: 8px 0;
+}
+
+.quote-mark {
+  font-size: 18px;
+  font-family: sans-serif;
+  font-weight: bold;
+  position: absolute;
+  color: #222;
+}
+
+.quote-mark.left {
+  top: -8px;
+  left: -5px;
+}
+
+.quote-mark.right {
+  bottom: 0px;
+  right: 0px;
+}
+
+#quote {
+  font-size: 8px;
+  line-height: 1.5;
+  color: black;
+  margin-bottom: 8px;
+  padding: 0 8px;
+}
+
+#character-name {
+  font-size: 7px;
+  color: black;
+}
+
+.bottom-divider {
+  margin-top: 12px;
+}
+
+/* Buttons */
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+}
